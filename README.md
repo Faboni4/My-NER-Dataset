@@ -10,17 +10,7 @@ A custom Named Entity Recognition (NER) dataset annotated using **Label Studio**
 ---
 
 ## Annotation Preview
-![Label Studio Annotation Preview](examples/preview.png)
-
----
-
-## Entity Schema
-
-| Entity Label | Description | Example |
-| :--- | :--- | :--- |
-| **`LABEL_1`** | Brief description of what this tag covers | *"Example text"* |
-| **`LABEL_2`** | Brief description of what this tag covers | *"Example text"* |
-| **`LABEL_3`** | Brief description of what this tag covers | *"Example text"* |
+![Label Studio Annotation Preview](examples/NER-Screenshot.png)
 
 ---
 
