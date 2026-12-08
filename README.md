@@ -26,8 +26,8 @@ A custom Named Entity Recognition (NER) dataset annotated using **Label Studio**
 ## Key Annotation Guidelines
 Full labeling rules can be found in [`docs/annotation_guide.md`](docs/annotation_guide.md). Key consistency decisions include:
 * **Rule 1:** e.g., Excluded titles (like "Dr." or "Mr.") from `PERSON` spans.
-* **Rule 2:** e.g., Do not label nationality words, vague words like company, recently,... 
-* **Rule 3:** e.g., When a name could be two types (for example Amazon), use the context.
+* **Rule 2:** e.g., Excluded nationality words, vague words like company, recently,... 
+* **Rule 3:** e.g., Used the context for a name that could be two types (for example Amazon).
 
 ---
 
