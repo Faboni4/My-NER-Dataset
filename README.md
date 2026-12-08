@@ -5,7 +5,6 @@ A custom Named Entity Recognition (NER) dataset annotated using **Label Studio**
 
 * **Annotation Tool:** Label Studio
 * **Export Format:** JSON-MIN (Character-level spans)
-* **Dataset Size:** [X] sentences / documents
 
 ---
 
@@ -17,7 +16,6 @@ A custom Named Entity Recognition (NER) dataset annotated using **Label Studio**
 ## Entity Schema
 
 | Entity Label | Description 
-| :--- | :--- | :--- |
 | **`PERSON`** | Names of people 
 | **`ORG`** | companies, institutions, agencies. 
 | **`LOC`** | countries, cities, rivers, lakes, parks, buildings and landmarks.
