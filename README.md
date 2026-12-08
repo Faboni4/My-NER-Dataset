@@ -14,6 +14,17 @@ A custom Named Entity Recognition (NER) dataset annotated using **Label Studio**
 
 ---
 
+## Entity Schema
+
+| Entity Label | Description 
+| :--- | :--- | :--- |
+| **`PERSON`** | Names of people 
+| **`ORG`** | companies, institutions, agencies. 
+| **`LOC`** | countries, cities, rivers, lakes, parks, buildings and landmarks.
+| **`DATE`** | specific dates, days, months, years, date ranges.
+
+---
+
 ## Key Annotation Guidelines
 Full labeling rules can be found in [`docs/annotation_guide.md`](docs/annotation_guide.md). Key consistency decisions include:
 * **Rule 1:** e.g., Excluded titles (like "Dr." or "Mr.") from `PERSON` spans.
