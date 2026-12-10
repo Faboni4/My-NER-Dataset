@@ -1,0 +1,1790 @@
+[
+{
+  "text": "Dr. Amina Uwase joined the University of Rwanda in September 2021.",
+  "id": 4,
+  "label": [
+    {
+      "start": 4,
+      "end": 10,
+      "text": "Amina ",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 27,
+      "end": 47,
+      "text": "University of Rwanda",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 48,
+      "end": 65,
+      "text": "in September 2021",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 6,
+  "created_at": "2026-12-07T18:40:46.875757Z",
+  "updated_at": "2026-12-07T18:40:46.875757Z",
+  "lead_time": 28.885
+},
+{
+  "text": "Mr. Okello flew from Nairobi to Kigali on Tuesday.",
+  "id": 5,
+  "label": [
+    {
+      "start": 4,
+      "end": 11,
+      "text": "Okello ",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 21,
+      "end": 29,
+      "text": "Nairobi ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 32,
+      "end": 39,
+      "text": "Kigali ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 42,
+      "end": 49,
+      "text": "Tuesday",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 7,
+  "created_at": "2026-12-07T18:42:17.991012Z",
+  "updated_at": "2026-12-07T18:42:17.991012Z",
+  "lead_time": 19.207
+},
+{
+  "text": "Airtel Rwanda opened a new office in Huye last month.",
+  "id": 6,
+  "label": [
+    {
+      "start": 0,
+      "end": 13,
+      "text": "Airtel Rwanda",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 37,
+      "end": 42,
+      "text": "Huye ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 42,
+      "end": 52,
+      "text": "last month",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 8,
+  "created_at": "2026-12-07T18:43:01.910596Z",
+  "updated_at": "2026-12-07T18:43:01.910596Z",
+  "lead_time": 41.578
+},
+{
+  "text": "Jean’s laptop was repaired by Dell on 14 March.",
+  "id": 7,
+  "label": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "Jean",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 30,
+      "end": 35,
+      "text": "Dell ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 38,
+      "end": 46,
+      "text": "14 March",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 9,
+  "created_at": "2026-12-07T18:43:36.388163Z",
+  "updated_at": "2026-12-07T18:43:36.388163Z",
+  "lead_time": 26.6
+},
+{
+  "text": "We visited Lake Kivu and then the Volcanoes National Park.",
+  "id": 8,
+  "label": [
+    {
+      "start": 11,
+      "end": 20,
+      "text": "Lake Kivu",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 34,
+      "end": 57,
+      "text": "Volcanoes National Park",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 10,
+  "created_at": "2026-12-07T18:44:21.418546Z",
+  "updated_at": "2026-12-07T18:44:21.418546Z",
+  "lead_time": 43.309
+},
+{
+  "text": "The Rwandan players travelled to Uganda and stayed in Kampala.",
+  "id": 9,
+  "label": [
+    {
+      "start": 33,
+      "end": 40,
+      "text": "Uganda ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 54,
+      "end": 61,
+      "text": "Kampala",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 11,
+  "created_at": "2026-12-07T18:44:52.144577Z",
+  "updated_at": "2026-12-07T18:44:52.144577Z",
+  "lead_time": 25.664
+},
+{
+  "text": "Amazon shipped the package to Alice Mukamana on 2 May 2024.",
+  "id": 10,
+  "label": [
+    {
+      "start": 0,
+      "end": 7,
+      "text": "Amazon ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 29,
+      "end": 44,
+      "text": " Alice Mukamana",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 48,
+      "end": 58,
+      "text": "2 May 2024",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 12,
+  "created_at": "2026-12-07T18:45:35.274391Z",
+  "updated_at": "2026-12-07T18:45:35.274391Z",
+  "lead_time": 22.647000000000002
+},
+{
+  "text": "The meeting is scheduled for next Friday, said the President.",
+  "id": 11,
+  "label": [
+    {
+      "start": 34,
+      "end": 40,
+      "text": "Friday",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 13,
+  "created_at": "2026-12-07T18:46:42.047014Z",
+  "updated_at": "2026-12-07T18:46:42.047014Z",
+  "lead_time": 64.523
+},
+{
+  "text": "Kigali Convention Centre hosted the summit in 2019.",
+  "id": 12,
+  "label": [
+    {
+      "start": 0,
+      "end": 24,
+      "text": "Kigali Convention Centre",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 46,
+      "end": 50,
+      "text": "2019",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 14,
+  "created_at": "2026-12-07T18:47:31.057405Z",
+  "updated_at": "2026-12-07T18:47:31.057405Z",
+  "lead_time": 46.659
+},
+{
+  "text": "She works at Microsoft, but her brother, David Mutesi, works at Google.",
+  "id": 13,
+  "label": [
+    {
+      "start": 13,
+      "end": 22,
+      "text": "Microsoft",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 41,
+      "end": 53,
+      "text": "David Mutesi",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 64,
+      "end": 70,
+      "text": "Google",
+      "labels": [
+        "ORG"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 15,
+  "created_at": "2026-12-07T18:47:54.320543Z",
+  "updated_at": "2026-12-07T18:47:54.320543Z",
+  "lead_time": 21.299
+},
+{
+  "text": "Recently, prices have gone up.",
+  "id": 14,
+  "annotator": 1,
+  "annotation_id": 17,
+  "created_at": "2026-12-07T18:48:35.505839Z",
+  "updated_at": "2026-12-07T18:48:35.505839Z",
+  "lead_time": 2.212
+},
+{
+  "text": "The festival runs from 5 to 7 July in Musanze.",
+  "id": 15,
+  "label": [
+    {
+      "start": 23,
+      "end": 34,
+      "text": "5 to 7 July",
+      "labels": [
+        "DATE"
+      ]
+    },
+    {
+      "start": 38,
+      "end": 45,
+      "text": "Musanze",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 16,
+  "created_at": "2026-12-07T18:48:29.065762Z",
+  "updated_at": "2026-12-07T18:48:29.065762Z",
+  "lead_time": 19.148
+},
+{
+  "item_id": 2,
+  "text": "Jean Claude Habimana moved from Huye to Kigali in January 2020.",
+  "id": 142,
+  "label": [
+    {
+      "start": 0,
+      "end": 20,
+      "text": "Jean Claude Habimana",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 32,
+      "end": 37,
+      "text": "Huye ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 40,
+      "end": 47,
+      "text": "Kigali ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 50,
+      "end": 62,
+      "text": "January 2020",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 145,
+  "created_at": "2026-12-10T13:31:12.784506Z",
+  "updated_at": "2026-12-10T13:31:12.784506Z",
+  "lead_time": 28.278
+},
+{
+  "item_id": 3,
+  "text": "Mr. Mugisha works at Bank of Kigali and lives near Nyamirambo.",
+  "id": 143,
+  "label": [
+    {
+      "start": 4,
+      "end": 12,
+      "text": "Mugisha ",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 21,
+      "end": 35,
+      "text": "Bank of Kigali",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 51,
+      "end": 61,
+      "text": "Nyamirambo",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 146,
+  "created_at": "2026-12-10T13:31:41.061570Z",
+  "updated_at": "2026-12-10T13:31:41.061570Z",
+  "lead_time": 27.89
+},
+{
+  "item_id": 4,
+  "text": "Peter Ssemwogerere said the factory in Jinja would reopen next month.",
+  "id": 144,
+  "label": [
+    {
+      "start": 0,
+      "end": 18,
+      "text": "Peter Ssemwogerere",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 39,
+      "end": 45,
+      "text": "Jinja ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 58,
+      "end": 68,
+      "text": "next month",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 147,
+  "created_at": "2026-12-10T13:32:14.728443Z",
+  "updated_at": "2026-12-10T13:32:14.728443Z",
+  "lead_time": 33.298
+},
+{
+  "item_id": 5,
+  "text": "Professor Wangari Maathai founded the Green Belt Movement in 1977.",
+  "id": 145,
+  "label": [
+    {
+      "start": 10,
+      "end": 25,
+      "text": "Wangari Maathai",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 38,
+      "end": 57,
+      "text": "Green Belt Movement",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 61,
+      "end": 65,
+      "text": "1977",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 148,
+  "created_at": "2026-12-10T13:32:59.395019Z",
+  "updated_at": "2026-12-10T13:32:59.395019Z",
+  "lead_time": 44.31
+},
+{
+  "item_id": 6,
+  "text": "Khalid Omar, a doctor from Cairo, spoke at the Ministry of Health on Thursday.",
+  "id": 146,
+  "label": [
+    {
+      "start": 0,
+      "end": 11,
+      "text": "Khalid Omar",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 27,
+      "end": 32,
+      "text": "Cairo",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 47,
+      "end": 65,
+      "text": "Ministry of Health",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 69,
+      "end": 77,
+      "text": "Thursday",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 149,
+  "created_at": "2026-12-10T13:33:35.035389Z",
+  "updated_at": "2026-12-10T13:33:35.035389Z",
+  "lead_time": 35.269
+},
+{
+  "item_id": 7,
+  "text": "The World Health Organization released its findings on Monday.",
+  "id": 147,
+  "label": [
+    {
+      "start": 55,
+      "end": 61,
+      "text": "Monday",
+      "labels": [
+        "DATE"
+      ]
+    },
+    {
+      "start": 4,
+      "end": 29,
+      "text": "World Health Organization",
+      "labels": [
+        "ORG"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 150,
+  "created_at": "2026-12-10T13:33:47.624275Z",
+  "updated_at": "2026-12-10T13:39:56.399489Z",
+  "lead_time": 35.304
+},
+{
+  "item_id": 8,
+  "text": "A photographer from Ghana exhibited at the Louvre.",
+  "id": 148,
+  "label": [
+    {
+      "start": 20,
+      "end": 26,
+      "text": "Ghana ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 43,
+      "end": 49,
+      "text": "Louvre",
+      "labels": [
+        "ORG"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 151,
+  "created_at": "2026-12-10T13:34:24.540961Z",
+  "updated_at": "2026-12-10T13:34:24.540961Z",
+  "lead_time": 36.555
+},
+{
+  "item_id": 9,
+  "text": "The new bridge over the Nyabarongo River opened on 3 August 2021.",
+  "id": 149,
+  "label": [
+    {
+      "start": 24,
+      "end": 40,
+      "text": "Nyabarongo River",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 51,
+      "end": 64,
+      "text": "3 August 2021",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 152,
+  "created_at": "2026-12-10T13:42:09.959021Z",
+  "updated_at": "2026-12-10T13:42:09.959021Z",
+  "lead_time": 95.525
+},
+{
+  "item_id": 10,
+  "text": "She will visit the Eiffel Tower with her cousin Claire tomorrow.",
+  "id": 150,
+  "label": [
+    {
+      "start": 18,
+      "end": 31,
+      "text": " Eiffel Tower",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 48,
+      "end": 55,
+      "text": "Claire ",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 55,
+      "end": 63,
+      "text": "tomorrow",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 153,
+  "created_at": "2026-12-10T13:42:33.562908Z",
+  "updated_at": "2026-12-10T13:42:33.562908Z",
+  "lead_time": 23.242
+},
+{
+  "item_id": 11,
+  "text": "Heavy rain hit Musanze last night.",
+  "id": 151,
+  "label": [
+    {
+      "start": 15,
+      "end": 23,
+      "text": "Musanze ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 23,
+      "end": 33,
+      "text": "last night",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 154,
+  "created_at": "2026-12-10T13:42:50.625745Z",
+  "updated_at": "2026-12-10T13:42:50.625745Z",
+  "lead_time": 16.697
+},
+{
+  "item_id": 12,
+  "text": "We will launch the product in 2027.",
+  "id": 152,
+  "label": [
+    {
+      "start": 30,
+      "end": 34,
+      "text": "2027",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 155,
+  "created_at": "2026-12-10T13:43:01.646568Z",
+  "updated_at": "2026-12-10T13:43:01.646568Z",
+  "lead_time": 10.643
+},
+{
+  "item_id": 13,
+  "text": "The match was played at Amahoro Stadium in Kigali.",
+  "id": 153,
+  "label": [
+    {
+      "start": 24,
+      "end": 39,
+      "text": "Amahoro Stadium",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 43,
+      "end": 49,
+      "text": "Kigali",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 156,
+  "created_at": "2026-12-10T13:43:38.604984Z",
+  "updated_at": "2026-12-10T13:43:38.604984Z",
+  "lead_time": 36.641
+},
+{
+  "item_id": 14,
+  "text": "Bralirwa sponsored the event in Rubavu.",
+  "id": 154,
+  "label": [
+    {
+      "start": 0,
+      "end": 9,
+      "text": "Bralirwa ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 32,
+      "end": 38,
+      "text": "Rubavu",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 157,
+  "created_at": "2026-12-10T13:43:56.995169Z",
+  "updated_at": "2026-12-10T13:43:56.995169Z",
+  "lead_time": 17.998
+},
+{
+  "item_id": 15,
+  "text": "She said the results were disappointing.",
+  "id": 155,
+  "annotator": 1,
+  "annotation_id": 158,
+  "created_at": "2026-12-10T13:44:06.980568Z",
+  "updated_at": "2026-12-10T13:44:06.980568Z",
+  "lead_time": 9.629
+},
+{
+  "item_id": 16,
+  "text": "The University of Nairobi will host the conference in March 2027.",
+  "id": 156,
+  "label": [
+    {
+      "start": 4,
+      "end": 25,
+      "text": "University of Nairobi",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 54,
+      "end": 64,
+      "text": "March 2027",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 159,
+  "created_at": "2026-12-10T13:44:27.253372Z",
+  "updated_at": "2026-12-10T13:44:27.253372Z",
+  "lead_time": 19.882
+},
+{
+  "item_id": 17,
+  "text": "Microsoft and IBM announced a partnership.",
+  "id": 157,
+  "label": [
+    {
+      "start": 0,
+      "end": 10,
+      "text": "Microsoft ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 14,
+      "end": 18,
+      "text": "IBM ",
+      "labels": [
+        "ORG"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 160,
+  "created_at": "2026-12-10T13:44:36.565165Z",
+  "updated_at": "2026-12-10T13:44:36.565165Z",
+  "lead_time": 8.851
+},
+{
+  "item_id": 18,
+  "text": "The summit will take place in Addis Ababa from 10 to 12 November.",
+  "id": 158,
+  "label": [
+    {
+      "start": 30,
+      "end": 41,
+      "text": "Addis Ababa",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 47,
+      "end": 64,
+      "text": "10 to 12 November",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 161,
+  "created_at": "2026-12-10T13:45:01.313108Z",
+  "updated_at": "2026-12-10T13:45:01.313108Z",
+  "lead_time": 24.39
+},
+{
+  "item_id": 19,
+  "text": "Esther Mukamana won an award from UNICEF in 2022.",
+  "id": 159,
+  "label": [
+    {
+      "start": 0,
+      "end": 15,
+      "text": "Esther Mukamana",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 34,
+      "end": 41,
+      "text": "UNICEF ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 44,
+      "end": 48,
+      "text": "2022",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 162,
+  "created_at": "2026-12-10T13:45:21.370246Z",
+  "updated_at": "2026-12-10T13:45:21.370246Z",
+  "lead_time": 19.699
+},
+{
+  "item_id": 20,
+  "text": "Tesla opened a showroom in Oslo in October 2024.",
+  "id": 160,
+  "label": [
+    {
+      "start": 0,
+      "end": 6,
+      "text": "Tesla ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 27,
+      "end": 32,
+      "text": "Oslo ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 35,
+      "end": 47,
+      "text": "October 2024",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 163,
+  "created_at": "2026-12-10T13:45:38.350685Z",
+  "updated_at": "2026-12-10T13:45:38.350685Z",
+  "lead_time": 16.554
+},
+{
+  "item_id": 21,
+  "text": "The African Union headquarters are in Addis Ababa.",
+  "id": 161,
+  "label": [
+    {
+      "start": 4,
+      "end": 17,
+      "text": "African Union",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 38,
+      "end": 49,
+      "text": "Addis Ababa",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 164,
+  "created_at": "2026-12-10T13:45:55.829124Z",
+  "updated_at": "2026-12-10T13:45:55.829124Z",
+  "lead_time": 17.098
+},
+{
+  "item_id": 22,
+  "text": "Rwanda Revenue Authority will extend the deadline to 30 June.",
+  "id": 162,
+  "label": [
+    {
+      "start": 0,
+      "end": 24,
+      "text": "Rwanda Revenue Authority",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 53,
+      "end": 60,
+      "text": "30 June",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 165,
+  "created_at": "2026-12-10T13:46:22.417832Z",
+  "updated_at": "2026-12-10T13:46:22.417832Z",
+  "lead_time": 26.182
+},
+{
+  "item_id": 23,
+  "text": "Chinua Achebe was born in Nigeria.",
+  "id": 163,
+  "label": [
+    {
+      "start": 0,
+      "end": 13,
+      "text": "Chinua Achebe",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 26,
+      "end": 33,
+      "text": "Nigeria",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 166,
+  "created_at": "2026-12-10T13:46:33.533254Z",
+  "updated_at": "2026-12-10T13:46:33.533254Z",
+  "lead_time": 10.74
+},
+{
+  "item_id": 24,
+  "text": "President Naledi Dube visited Arusha last week.",
+  "id": 164,
+  "label": [
+    {
+      "start": 10,
+      "end": 21,
+      "text": "Naledi Dube",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 30,
+      "end": 37,
+      "text": "Arusha ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 37,
+      "end": 46,
+      "text": "last week",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 167,
+  "created_at": "2026-12-10T13:46:52.813258Z",
+  "updated_at": "2026-12-10T13:46:52.813258Z",
+  "lead_time": 18.943
+},
+{
+  "item_id": 25,
+  "text": "David Okoth has not spoken to the press since Wednesday.",
+  "id": 165,
+  "label": [
+    {
+      "start": 0,
+      "end": 11,
+      "text": "David Okoth",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 46,
+      "end": 55,
+      "text": "Wednesday",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 168,
+  "created_at": "2026-12-10T13:47:18.750745Z",
+  "updated_at": "2026-12-10T13:47:18.750745Z",
+  "lead_time": 25.575
+},
+{
+  "item_id": 26,
+  "text": "The Nile flows through Uganda and Sudan.",
+  "id": 166,
+  "label": [
+    {
+      "start": 4,
+      "end": 9,
+      "text": "Nile ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 23,
+      "end": 30,
+      "text": "Uganda ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 34,
+      "end": 39,
+      "text": "Sudan",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 169,
+  "created_at": "2026-12-10T13:50:18.460086Z",
+  "updated_at": "2026-12-10T13:50:18.460086Z",
+  "lead_time": 179.346
+},
+{
+  "item_id": 27,
+  "text": "Google opened a new office in Lagos in 2023.",
+  "id": 167,
+  "label": [
+    {
+      "start": 0,
+      "end": 7,
+      "text": "Google ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 30,
+      "end": 36,
+      "text": "Lagos ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 39,
+      "end": 43,
+      "text": "2023",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 170,
+  "created_at": "2026-12-10T13:51:12.981109Z",
+  "updated_at": "2026-12-10T13:51:12.981109Z",
+  "lead_time": 20.287
+},
+{
+  "item_id": 28,
+  "text": "We took a boat across Lake Victoria to Entebbe.",
+  "id": 168,
+  "label": [
+    {
+      "start": 22,
+      "end": 35,
+      "text": "Lake Victoria",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 39,
+      "end": 46,
+      "text": "Entebbe",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 171,
+  "created_at": "2026-12-10T13:51:28.851755Z",
+  "updated_at": "2026-12-10T13:51:28.851755Z",
+  "lead_time": 15.512
+},
+{
+  "item_id": 29,
+  "text": "Liverpool beat Arsenal on Sunday.",
+  "id": 169,
+  "label": [
+    {
+      "start": 0,
+      "end": 10,
+      "text": "Liverpool ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 15,
+      "end": 23,
+      "text": "Arsenal ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 26,
+      "end": 32,
+      "text": "Sunday",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 172,
+  "created_at": "2026-12-10T13:51:39.369094Z",
+  "updated_at": "2026-12-10T13:51:39.369094Z",
+  "lead_time": 10.176
+},
+{
+  "item_id": 30,
+  "text": "The Ugandan delegation arrived in Kigali on Friday.",
+  "id": 170,
+  "label": [
+    {
+      "start": 34,
+      "end": 41,
+      "text": "Kigali ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 44,
+      "end": 50,
+      "text": "Friday",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 173,
+  "created_at": "2026-12-10T13:51:58.121784Z",
+  "updated_at": "2026-12-10T13:51:58.121784Z",
+  "lead_time": 18.422
+},
+{
+  "item_id": 31,
+  "text": "Sarah Kamau’s startup was acquired by Safaricom yesterday.",
+  "id": 171,
+  "label": [
+    {
+      "start": 0,
+      "end": 11,
+      "text": "Sarah Kamau",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 38,
+      "end": 48,
+      "text": "Safaricom ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 48,
+      "end": 57,
+      "text": "yesterday",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 174,
+  "created_at": "2026-12-10T13:52:23.334788Z",
+  "updated_at": "2026-12-10T13:52:23.334788Z",
+  "lead_time": 24.788
+},
+{
+  "item_id": 32,
+  "text": "Coca-Cola has a plant in Kigali.",
+  "id": 172,
+  "label": [
+    {
+      "start": 0,
+      "end": 9,
+      "text": "Coca-Cola",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 25,
+      "end": 31,
+      "text": "Kigali",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 175,
+  "created_at": "2026-12-10T13:52:41.793521Z",
+  "updated_at": "2026-12-10T13:52:41.793521Z",
+  "lead_time": 18.035
+},
+{
+  "item_id": 33,
+  "text": "Prices at the market rose sharply recently.",
+  "id": 173,
+  "annotator": 1,
+  "annotation_id": 176,
+  "created_at": "2026-12-10T13:52:48.121577Z",
+  "updated_at": "2026-12-10T13:52:48.121577Z",
+  "lead_time": 5.968
+},
+{
+  "item_id": 34,
+  "text": "They hiked up Mount Nyiragongo near Goma.",
+  "id": 174,
+  "label": [
+    {
+      "start": 14,
+      "end": 30,
+      "text": "Mount Nyiragongo",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 36,
+      "end": 40,
+      "text": "Goma",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 177,
+  "created_at": "2026-12-10T13:53:00.983544Z",
+  "updated_at": "2026-12-10T13:53:00.983544Z",
+  "lead_time": 12.548
+},
+{
+  "item_id": 35,
+  "text": "Marie Claire Uwase graduated from Carnegie Mellon University in May 2019.",
+  "id": 175,
+  "label": [
+    {
+      "start": 0,
+      "end": 18,
+      "text": "Marie Claire Uwase",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 34,
+      "end": 60,
+      "text": "Carnegie Mellon University",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 64,
+      "end": 72,
+      "text": "May 2019",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 178,
+  "created_at": "2026-12-10T13:53:23.121195Z",
+  "updated_at": "2026-12-10T13:53:23.121195Z",
+  "lead_time": 21.797
+},
+{
+  "item_id": 36,
+  "text": "BBC reported that Linda Nsabimana had won the race.",
+  "id": 176,
+  "label": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "BBC ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 18,
+      "end": 33,
+      "text": "Linda Nsabimana",
+      "labels": [
+        "PER"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 179,
+  "created_at": "2026-12-10T13:53:41.525094Z",
+  "updated_at": "2026-12-10T13:53:41.525094Z",
+  "lead_time": 17.972
+},
+{
+  "item_id": 37,
+  "text": "MTN Rwanda launched a new data bundle on 1 April.",
+  "id": 177,
+  "label": [
+    {
+      "start": 0,
+      "end": 10,
+      "text": "MTN Rwanda",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 41,
+      "end": 48,
+      "text": "1 April",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 180,
+  "created_at": "2026-12-10T13:54:08.773197Z",
+  "updated_at": "2026-12-10T13:54:08.773197Z",
+  "lead_time": 26.833
+},
+{
+  "item_id": 38,
+  "text": "Our team meets weekly to review progress.",
+  "id": 178,
+  "annotator": 1,
+  "annotation_id": 181,
+  "created_at": "2026-12-10T13:54:22.501831Z",
+  "updated_at": "2026-12-10T13:54:22.501831Z",
+  "lead_time": 13.353
+},
+{
+  "item_id": 39,
+  "text": "Roald Amundsen reached the South Pole in December 1911.",
+  "id": 179,
+  "label": [
+    {
+      "start": 0,
+      "end": 14,
+      "text": "Roald Amundsen",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 27,
+      "end": 37,
+      "text": "South Pole",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 41,
+      "end": 54,
+      "text": "December 1911",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 182,
+  "created_at": "2026-12-10T13:54:42.705790Z",
+  "updated_at": "2026-12-10T13:54:42.705790Z",
+  "lead_time": 19.881
+},
+{
+  "item_id": 41,
+  "text": "Fatuma Hassan joined Unilever in 2018 and moved to Mombasa.",
+  "id": 181,
+  "label": [
+    {
+      "start": 0,
+      "end": 13,
+      "text": "Fatuma Hassan",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 21,
+      "end": 30,
+      "text": "Unilever ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 33,
+      "end": 38,
+      "text": "2018 ",
+      "labels": [
+        "DATE"
+      ]
+    },
+    {
+      "start": 51,
+      "end": 58,
+      "text": "Mombasa",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 184,
+  "created_at": "2026-12-10T13:55:50.960694Z",
+  "updated_at": "2026-12-10T13:55:50.960694Z",
+  "lead_time": 33.542
+},
+{
+  "item_id": 42,
+  "text": "Dr. Grace Ingabire presented the report at Rwanda Development Board on 12 June.",
+  "id": 182,
+  "label": [
+    {
+      "start": 4,
+      "end": 18,
+      "text": "Grace Ingabire",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 43,
+      "end": 67,
+      "text": "Rwanda Development Board",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 71,
+      "end": 78,
+      "text": "12 June",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 185,
+  "created_at": "2026-12-10T13:57:58.643107Z",
+  "updated_at": "2026-12-10T13:57:58.643107Z",
+  "lead_time": 24.96
+},
+{
+  "item_id": 43,
+  "text": "He lives in a small village near Mount Kenya.",
+  "id": 183,
+  "label": [
+    {
+      "start": 33,
+      "end": 44,
+      "text": "Mount Kenya",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 186,
+  "created_at": "2026-12-10T13:58:15.190557Z",
+  "updated_at": "2026-12-10T13:58:15.190557Z",
+  "lead_time": 16.132
+},
+{
+  "item_id": 44,
+  "text": "Netflix released the series on 5 May 2022.",
+  "id": 184,
+  "label": [
+    {
+      "start": 0,
+      "end": 8,
+      "text": "Netflix ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 31,
+      "end": 41,
+      "text": "5 May 2022",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 187,
+  "created_at": "2026-12-10T13:58:26.602181Z",
+  "updated_at": "2026-12-10T13:58:26.602181Z",
+  "lead_time": 11.085
+},
+{
+  "item_id": 45,
+  "text": "Omar Diallo flew from Dakar to Paris.",
+  "id": 185,
+  "label": [
+    {
+      "start": 0,
+      "end": 11,
+      "text": "Omar Diallo",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 22,
+      "end": 28,
+      "text": "Dakar ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 31,
+      "end": 36,
+      "text": "Paris",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 188,
+  "created_at": "2026-12-10T13:58:39.059692Z",
+  "updated_at": "2026-12-10T13:58:39.059692Z",
+  "lead_time": 12.108
+},
+{
+  "item_id": 46,
+  "text": "Airtel expanded its network in Tanzania in December 2024.",
+  "id": 186,
+  "label": [
+    {
+      "start": 0,
+      "end": 7,
+      "text": "Airtel ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 31,
+      "end": 40,
+      "text": "Tanzania ",
+      "labels": [
+        "LOC"
+      ]
+    },
+    {
+      "start": 43,
+      "end": 56,
+      "text": "December 2024",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 189,
+  "created_at": "2026-12-10T13:58:54.726359Z",
+  "updated_at": "2026-12-10T13:58:54.726359Z",
+  "lead_time": 15.321
+},
+{
+  "item_id": 47,
+  "text": "Kevin Mutabazi bought a car in Dar es Salaam.",
+  "id": 187,
+  "label": [
+    {
+      "start": 0,
+      "end": 14,
+      "text": "Kevin Mutabazi",
+      "labels": [
+        "PER"
+      ]
+    },
+    {
+      "start": 31,
+      "end": 44,
+      "text": "Dar es Salaam",
+      "labels": [
+        "LOC"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 190,
+  "created_at": "2026-12-10T13:59:12.502621Z",
+  "updated_at": "2026-12-10T13:59:12.502621Z",
+  "lead_time": 16.967
+},
+{
+  "item_id": 48,
+  "text": "The workshop starts on Monday.",
+  "id": 188,
+  "label": [
+    {
+      "start": 23,
+      "end": 29,
+      "text": "Monday",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 191,
+  "created_at": "2026-12-10T13:59:19.587117Z",
+  "updated_at": "2026-12-10T13:59:19.587117Z",
+  "lead_time": 6.754
+},
+{
+  "item_id": 49,
+  "text": "Apple will unveil its new phone on 9 September.",
+  "id": 189,
+  "label": [
+    {
+      "start": 0,
+      "end": 6,
+      "text": "Apple ",
+      "labels": [
+        "ORG"
+      ]
+    },
+    {
+      "start": 35,
+      "end": 46,
+      "text": "9 September",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 192,
+  "created_at": "2026-12-10T13:59:34.497992Z",
+  "updated_at": "2026-12-10T13:59:34.497992Z",
+  "lead_time": 14.572
+},
+{
+  "item_id": 50,
+  "text": "The Rwandan coffee harvest begins in April.",
+  "id": 190,
+  "label": [
+    {
+      "start": 37,
+      "end": 42,
+      "text": "April",
+      "labels": [
+        "DATE"
+      ]
+    }
+  ],
+  "annotator": 1,
+  "annotation_id": 193,
+  "created_at": "2026-12-10T13:59:43.065594Z",
+  "updated_at": "2026-12-10T13:59:43.065594Z",
+  "lead_time": 8.226
+}
+]
