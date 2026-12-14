@@ -5,7 +5,7 @@ A custom Named Entity Recognition (NER) dataset annotated using **Label Studio**
 
 * **Annotation Tool:** Label Studio
 * **Export Format:** JSON-MIN (Character-level spans)
-**Dataset Size:** 100 annotated sentences
+* **Dataset Size:** 100 annotated sentences
 
 ---
 
